@@ -1,0 +1,7 @@
+NextJs
+TailwindCSS
+Prisma+Neon
+ai-SDK
+openAi API-key
+clerk
+shadcn ui
